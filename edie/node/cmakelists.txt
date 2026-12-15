@@ -1,0 +1,7 @@
+cmake_minimum_required(VERSION 3.21)
+project(edie_node CXX)
+
+find_package(fmt CONFIG REQUIRED)
+
+add_executable(edie_node src/main.cpp)
+target_link_libraries(edie_node PRIVATE fmt::fmt)
